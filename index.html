@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <link rel="stylesheet" href="css/index.css" />
+        <!-- SweetAlert2 -->
+        <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+        <!-- GSAP -->
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+        <title>Memorama</title>
+    </head>
+    <body>
+        <header>
+            <p>Logo</p>
+        </header>
+
+        <main>
+            <h1 class="title-juego">"Juego de Memoria"</h1>
+            <div class="tablero" id="tablero"></div>
+        </main>
+
+        <aside>
+            <div id="mensajeInicio" class="mensaje-inicio">
+                Presione una carta para comenzar a jugar
+            </div>
+            <div class="stats">
+                <div id="mensaje"></div>
+
+                <div id="intentosInfo"></div>
+            </div>
+
+            <div class="descript">
+                <p class="p-title">"Instrucciones:"</p>
+                <p class="p-info">
+                    Realice parejas de cartas iguales, si logra encontrar todas
+                    las parejas en el menor número de intentos, ganará el juego.
+                    No olvide tomar una captura de pantalla al finalizar el
+                    juego y enviarla al correo. No es necesario que envíe las
+                    imágenes, solo la captura del juego. Haga clic en el botón
+                    "Regresar" para volver al formulario y enviar su captura.
+                    Esta es una actividad obligatoria.
+                </p>
+            </div>
+        </aside>
+
+        <footer></footer>
+
+        <script src="js/index.js"></script>
+    </body>
+</html>
